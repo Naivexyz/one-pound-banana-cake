@@ -13,7 +13,7 @@ import os
 
 RECIPE = """ONE-POUND BANANA CAKE
 
-1 lb (454 g) each: flour, butter, sugar, eggs (~8 shelled), very ripe bananas; plus 2 tsp baking powder, 1 tsp soda, 1 tsp vanilla, pinch of salt.
+1 lb (454 g) each: flour, butter, sugar, eggs (~8 medium), very ripe bananas; plus 2 tsp baking powder, 1 tsp soda, 1 tsp vanilla, pinch of salt.
 
 1. Oven 180C (160C fan/350F). Butter and line a 23 cm tin.
 2. Mash bananas, a few lumps left.
